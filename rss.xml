@@ -6,7 +6,7 @@
     <description>Monthly updates from the Digital Pāḷi Dictionary.</description>
     <language>en</language>
     <managingEditor>dpd@4nt.org (Bodhirasa Bhikkhu)</managingEditor>
-    <lastBuildDate>Wed, 02 Dec 2026 23:13:46 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:16:11 GMT</lastBuildDate>
     <atom:link href="https://docs.dpdict.net/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Digital Pāḷi Dictionary update — October 2026</title>
@@ -808,7 +808,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update (December 2024)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,  &lt;/p&gt;
 &lt;p&gt;There are a few new features worth noting this month.&lt;/p&gt;
-&lt;p&gt;For Russian speakers, the &lt;a href="https://dpdict.net/ru/"&gt;DPD website&lt;/a&gt; and &lt;a href="https://digitalpalidictionary.github.io/rus/dpdict.html"&gt;DPD docs&lt;/a&gt; are now fully translated. There is also a combined English-Russian version &lt;a href="https://digitalpalidictionary.github.io/rus/dpd_rus.html"&gt;available for download&lt;/a&gt;. If you have knowledge of Russian and Pāḷi, &lt;a href="mailto:devamitta@sasanarakkha.org"&gt;please get in touch&lt;/a&gt; to help improve this facility.&lt;/p&gt;
+&lt;p&gt;For Russian speakers, the &lt;a href="https://ru.dpdict.net/"&gt;DPD website&lt;/a&gt; and &lt;a href="https://devamitta.github.io/dpd.rus/"&gt;DPD docs&lt;/a&gt; are now fully translated. There is also a combined English-Russian version &lt;a href="https://devamitta.github.io/dpd.rus/dpd_rus/"&gt;available for download&lt;/a&gt;. If you have knowledge of Russian and Pāḷi, &lt;a href="mailto:devamitta@sasanarakkha.org"&gt;please get in touch&lt;/a&gt; to help improve this facility.&lt;/p&gt;
 &lt;p&gt;This is the first completed translation of DPD, there are a few more in the works.&lt;/p&gt;
 &lt;p&gt;Thanks for the abundant &lt;strong&gt;feedback&lt;/strong&gt;, I have added all relevant suggestions and corrections.&lt;/p&gt;
 &lt;p&gt;With that, I am very happy to share today's release with you. Please use these links to download the latest version of DPD for your device.&lt;/p&gt;
