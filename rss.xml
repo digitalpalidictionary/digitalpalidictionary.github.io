@@ -6,7 +6,7 @@
     <description>Monthly updates from the Digital Pāḷi Dictionary.</description>
     <language>en</language>
     <managingEditor>dpd@4nt.org (Bodhirasa Bhikkhu)</managingEditor>
-    <lastBuildDate>Sat, 28 Nov 2026 23:16:34 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 23:13:46 GMT</lastBuildDate>
     <atom:link href="https://docs.dpdict.net/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Digital Pāḷi Dictionary update — October 2026</title>
@@ -725,7 +725,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;Dear Venerable monastics, professors, and Pāḷi nerds,&lt;/p&gt;
 &lt;p&gt;There is one dictionary update worth noting this month.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;- CST Bold Definitions Search&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The DPD website &lt;a href="http://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; now contains a search engine to find &lt;strong&gt;bold defined&lt;/strong&gt; terms within the Chaṭṭha Saṅgāyana Tipiṭaka. This allows you to quickly find definitions of words in Pāḷi within Vinaya, Khuddaka Nikāya, Aṭṭhakathā, Ṭīkā and Aññā texts. This is a modern version of the only dictionary Buddhist monstics have been using for millenia. For detailed information on how to use this feature, please see the &lt;a href="https://digitalpalidictionary.github.io/dpdict_bd.html"&gt;DPD docs website&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The DPD website &lt;a href="http://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; now contains a search engine to find &lt;strong&gt;bold defined&lt;/strong&gt; terms within the Chaṭṭha Saṅgāyana Tipiṭaka. This allows you to quickly find definitions of words in Pāḷi within Vinaya, Khuddaka Nikāya, Aṭṭhakathā, Ṭīkā and Aññā texts. This is a modern version of the only dictionary Buddhist monstics have been using for millenia. For detailed information on how to use this feature, please see the &lt;a href="https://digitalpalidictionary.github.io/webapp/cst_bold_def/"&gt;DPD docs website&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="image.png" src="https://docs.dpdict.net/pics/newsletters/06f8993dd123.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;- Latest release&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;With that, I am very happy to share today's release with you. Please use these links to download the latest version of DPD for your device:&lt;/p&gt;
@@ -884,9 +884,9 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;DPD now instantly recognises all words combined with &lt;strong&gt;&lt;em&gt;api, ca, eva&lt;/em&gt; and &lt;em&gt;iti&lt;/em&gt;,&lt;/strong&gt; which are the four most common words in sandhi compounds.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;IPA&lt;/strong&gt; (International Phonetic Alphabet) is now tentatively included in the Grammar tab. This will facilitate the inclusion of text-to-speech pronunciation in future.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="image.png" src="https://docs.dpdict.net/pics/newsletters/bfd412785d18.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;You can now use &lt;a href="http://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; to always get the &lt;strong&gt;latest DPD online data&lt;/strong&gt; inside &lt;a href="https://digitalpalidictionary.github.io/dpdict_api_gd.html"&gt;GoldenDict&lt;/a&gt; and &lt;a href="https://digitalpalidictionary.github.io/dpdict_api_dt.html"&gt;DictTango&lt;/a&gt; without ever having to update. Find out more &lt;a href="https://digitalpalidictionary.github.io/dpdict_api_gd.html"&gt;here&lt;/a&gt;. This method combines all the best features of the website with the functionality of your favourite dictionary program. This is what it looks like in GoldenDict.&lt;/p&gt;
+&lt;p&gt;You can now use &lt;a href="http://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; to always get the &lt;strong&gt;latest DPD online data&lt;/strong&gt; inside &lt;a href="https://digitalpalidictionary.github.io/webapp/api_goldendict/"&gt;GoldenDict&lt;/a&gt; and &lt;a href="https://digitalpalidictionary.github.io/webapp/api_dicttango/"&gt;DictTango&lt;/a&gt; without ever having to update. Find out more &lt;a href="https://digitalpalidictionary.github.io/webapp/api_goldendict/"&gt;here&lt;/a&gt;. This method combines all the best features of the website with the functionality of your favourite dictionary program. This is what it looks like in GoldenDict.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="image.png" src="https://docs.dpdict.net/pics/newsletters/607898326ebc.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;And finally, for those of you who use a &lt;strong&gt;Kobo&lt;/strong&gt;&lt;strong&gt;eReader&lt;/strong&gt;, DPD is now available as a native dictionary. It's quick to install, &lt;a href="https://digitalpalidictionary.github.io/kobo.html"&gt;here's how&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;And finally, for those of you who use a &lt;strong&gt;Kobo&lt;/strong&gt;&lt;strong&gt;eReader&lt;/strong&gt;, DPD is now available as a native dictionary. It's quick to install, &lt;a href="https://digitalpalidictionary.github.io/install/kobo/"&gt;here's how&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;With that, I am very happy to share today's release with you. Please use these links to download the latest version of DPD for your device.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/v0.1.20240720/dpd-goldendict.zip"&gt;DPD for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/v0.1.20240720/dpd-mdict.zip"&gt;DPD for MDict and DictTango&lt;/a&gt;&lt;br /&gt;
@@ -927,10 +927,10 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,&lt;/p&gt;
 &lt;p&gt;Today marks the third year since DPD has been publicly available. A hearty thank you for all your support and suggestions during this time.   &lt;/p&gt;
 &lt;p&gt;There are a few dictionary updates worth noting this month.&lt;/p&gt;
-&lt;p&gt;A light version of DPD has now been integrated into the &lt;a href="https://suttacentral.net/mn152/en/sujato?lang=en&amp;amp;layout=linebyline&amp;amp;reference=none&amp;amp;notes=asterisk&amp;amp;highlight=false&amp;amp;script=latin"&gt;&lt;strong&gt;Sutta Central&lt;/strong&gt;&lt;/a&gt; website, giving much improved dictionary lookup. All credit must go to Ven. Cittadhammo in the UK for taking the initiative with coding this. Here are some &lt;a href="https://digitalpalidictionary.github.io/sutta_central.html"&gt;quick instructions&lt;/a&gt; to get the best results.&lt;/p&gt;
+&lt;p&gt;A light version of DPD has now been integrated into the &lt;a href="https://suttacentral.net/mn152/en/sujato?lang=en&amp;amp;layout=linebyline&amp;amp;reference=none&amp;amp;notes=asterisk&amp;amp;highlight=false&amp;amp;script=latin"&gt;&lt;strong&gt;Sutta Central&lt;/strong&gt;&lt;/a&gt; website, giving much improved dictionary lookup. All credit must go to Ven. Cittadhammo in the UK for taking the initiative with coding this. Here are some &lt;a href="https://digitalpalidictionary.github.io/integrations/sutta_central/"&gt;quick instructions&lt;/a&gt; to get the best results.&lt;/p&gt;
 &lt;p&gt;Good news for Russian speakers - a &lt;strong&gt;Russian version of DPD&lt;/strong&gt; is now available on this &lt;a href="https://github.com/digitalpalidictionary/rus-release/releases"&gt;GitHub page&lt;/a&gt;. Fifty thousand words are included, a large portion done manually and the remainder by AI using contextual sentences. If you have the linguistic ability to help check them, please &lt;a href="mailto:devamitta@sasanarakkha.org"&gt;contact&lt;/a&gt; Ven. Devamitta in Malaysia.&lt;/p&gt;
 &lt;p&gt;DPD GoldenDict and MDict have both radically &lt;strong&gt;decreased in size&lt;/strong&gt;, from 400MB down to 170MB. Untangling this knotty code would not have been possible without the help of Ven. Kusalacitto in Thailand.&lt;/p&gt;
-&lt;p&gt;If you are having any problems with &lt;strong&gt;DPD buttons not working&lt;/strong&gt;, please update to the latest version of &lt;strong&gt;GoldenDict NG&lt;/strong&gt;(= Next Generation) for &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;Windows&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install_mac.html"&gt;Mac&lt;/a&gt;, or use DictTango on &lt;a href="https://digitalpalidictionary.github.io/install_android_dicttango.html"&gt;Android&lt;/a&gt;.  Tell a friend!&lt;/p&gt;
+&lt;p&gt;If you are having any problems with &lt;strong&gt;DPD buttons not working&lt;/strong&gt;, please update to the latest version of &lt;strong&gt;GoldenDict NG&lt;/strong&gt;(= Next Generation) for &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;Windows&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/mac/"&gt;Mac&lt;/a&gt;, or use DictTango on &lt;a href="https://digitalpalidictionary.github.io/install/android_dicttango/"&gt;Android&lt;/a&gt;.  Tell a friend!&lt;/p&gt;
 &lt;p&gt;I am always grateful to those of you who have contributed &lt;a href="https://docs.google.com/forms/d/e/1FAIpQLSfResxEUiRCyFITWPkzoQ2HhHEvUS5fyg68Rl28hFH6vhHlaA/viewform"&gt;&lt;strong&gt;new words&lt;/strong&gt;&lt;/a&gt; and submitted &lt;a href="https://docs.google.com/forms/d/e/1FAIpQLSf9boBe7k5tCwq7LdWgBHHGIPVc4ROO5yjVDo1X5LDAxkmGWQ/viewform"&gt;&lt;strong&gt;feedback suggestions&lt;/strong&gt;&lt;/a&gt;. As the database grows in size, it's so helpful to have many eyes to see what is missing or needs fixing.&lt;/p&gt;
 &lt;p&gt;As a final bonus, here's another great digital dictionary that has recently become available, &lt;strong&gt;Margaret Cone's &lt;a href="https://gandhari.org/dictionary?section=dop"&gt;Dictionary of Pāli&lt;/a&gt; Volumes I-III&lt;/strong&gt;. The Pāli Text Society must be commended for digitizing this valuable resource.&lt;/p&gt;
 &lt;p&gt;With that, I am very happy to share today's release with you. Please use these links to download the latest versions.&lt;/p&gt;
@@ -1043,8 +1043,8 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;There are a few DPD updates worth noting this month.&lt;/p&gt;
 &lt;p&gt;There is now 100% word recognition up to and including the &lt;strong&gt;Theragātha&lt;/strong&gt; in Khuddaka Nikāya. I really appreciate the rich choir of ancient voices to be found in this collection of verse.&lt;/p&gt;
 &lt;p&gt;There has been a substantial update to the &lt;strong&gt;Sanskrit&lt;/strong&gt; cognates found in DPD, over 8,000 have been added and revised. A big thank you to Ramakrishnan Suryanarayanan in the UK for the upgrade.&lt;/p&gt;
-&lt;p&gt;For &lt;strong&gt;Android&lt;/strong&gt; users, I can highly recommend the &lt;strong&gt;&lt;a href="https://play.google.com/store/apps/details?id=cn.jimex.dict&amp;amp;pcampaignid=web_share"&gt;DictTango&lt;/a&gt;&lt;/strong&gt; app as a superior alternative to MDict. Here are detailed &lt;a href="https://digitalpalidictionary.github.io/install_android_dicttango.html"&gt;step-by-step instructions for setting it up&lt;/a&gt; on your device.&lt;/p&gt;
-&lt;p&gt;If you use &lt;strong&gt;Tipitaka Pali Reader&lt;/strong&gt;, the latest version has significantly improved dictionary recognition. Please update your TPR and &lt;a href="https://digitalpalidictionary.github.io/tpr.html#get-the-latest-version-of-dpd"&gt;download the latest DPD in extensions&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;For &lt;strong&gt;Android&lt;/strong&gt; users, I can highly recommend the &lt;strong&gt;&lt;a href="https://play.google.com/store/apps/details?id=cn.jimex.dict&amp;amp;pcampaignid=web_share"&gt;DictTango&lt;/a&gt;&lt;/strong&gt; app as a superior alternative to MDict. Here are detailed &lt;a href="https://digitalpalidictionary.github.io/install/android_dicttango/"&gt;step-by-step instructions for setting it up&lt;/a&gt; on your device.&lt;/p&gt;
+&lt;p&gt;If you use &lt;strong&gt;Tipitaka Pali Reader&lt;/strong&gt;, the latest version has significantly improved dictionary recognition. Please update your TPR and &lt;a href="https://digitalpalidictionary.github.io/integrations/tpr/#updates"&gt;download the latest DPD in extensions&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;For &lt;strong&gt;Kindle&lt;/strong&gt; users, there is now an &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-12-27/dpd-kindle.epub"&gt;&lt;strong&gt;epub&lt;/strong&gt;&lt;/a&gt; version available for Send-to-Kindle.&lt;/p&gt;
 &lt;p&gt;Thank you to all of you who have given &lt;strong&gt;feedback&lt;/strong&gt;. Your additions and corrections really help to improve the nuanced details of each dictionary entry.&lt;/p&gt;
 &lt;p&gt;With that, I am happy to share today's release with you. Please use these &lt;strong&gt;links to download&lt;/strong&gt; the latest versions.&lt;/p&gt;
@@ -1065,7 +1065,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,&lt;/p&gt;
 &lt;p&gt;There are a few DPD updates worth noting this month.&lt;/p&gt;
 &lt;p&gt;There is now 100% word recognition as far as the &lt;strong&gt;Sutta Nipāta&lt;/strong&gt; in Khuddaka Nikāya, it really makes reading the original text of these difficult books a pleasure.&lt;/p&gt;
-&lt;p&gt;I am looking for assistance with some relatively simple &lt;strong&gt;coding in Javascript&lt;/strong&gt;, and a more complex project with &lt;strong&gt;Flutter&lt;/strong&gt;. If you are a coder, please &lt;a href="https://digitalpalidictionary.github.io/coding_help.html"&gt;click here for more details&lt;/a&gt;. If you know any coders, please share &lt;a href="https://digitalpalidictionary.github.io/coding_help.html"&gt;this link&lt;/a&gt; with them.&lt;/p&gt;
+&lt;p&gt;I am looking for assistance with some relatively simple &lt;strong&gt;coding in Javascript&lt;/strong&gt;, and a more complex project with &lt;strong&gt;Flutter&lt;/strong&gt;. If you are a coder, please &lt;a href="https://digitalpalidictionary.github.io/contributing/code/"&gt;click here for more details&lt;/a&gt;. If you know any coders, please share &lt;a href="https://digitalpalidictionary.github.io/contributing/code/"&gt;this link&lt;/a&gt; with them.&lt;/p&gt;
 &lt;p&gt;Thank you for all the excellent &lt;strong&gt;feedback&lt;/strong&gt; over the past few months. Please keep catching and reporting those errors and omissions.&lt;/p&gt;
 &lt;p&gt;With that, here is today's release. Please use these &lt;strong&gt;links to download&lt;/strong&gt; the latest versions. All the files are now bundled together for easy downloading. Just unzip and copy to your local directory.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-11-27/dpd-goldendict.zip"&gt;DPD for GoldenDict&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
@@ -1099,11 +1099,11 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;&lt;strong&gt;Kindle&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-08-01/dpd-kindle.mobi"&gt;DPD for Kindle&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to install DPD for &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;Win&lt;/a&gt; /  &lt;a href="https://digitalpalidictionary.github.io/install_mac.html"&gt;Mac&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install_linux.html"&gt;Linux&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install_ios.html"&gt;iOS&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install_android_mdict.html"&gt;Android&lt;/a&gt;, and &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt; thereafter.&lt;/p&gt;
-&lt;p&gt;Do you have a Kindle? Here's how to &lt;a href="https://digitalpalidictionary.github.io/kindle.html"&gt;add DPD as a Kindle dictionary&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here's how to get this latest version of DPD inside &lt;a href="https://digitalpalidictionary.github.io/tpr.html#get-the-latest-version-of-dpd"&gt;Tipitaka Pali Reader&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog are here&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to install DPD for &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;Win&lt;/a&gt; /  &lt;a href="https://digitalpalidictionary.github.io/install/mac/"&gt;Mac&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install/linux/"&gt;Linux&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install/ios/"&gt;iOS&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install/android_dicttango/"&gt;Android&lt;/a&gt;, and &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt; thereafter.&lt;/p&gt;
+&lt;p&gt;Do you have a Kindle? Here's how to &lt;a href="https://digitalpalidictionary.github.io/install/kindle/"&gt;add DPD as a Kindle dictionary&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Here's how to get this latest version of DPD inside &lt;a href="https://digitalpalidictionary.github.io/integrations/tpr/#updates"&gt;Tipitaka Pali Reader&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog are here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;May all the monastics have a most fruitful Rains Retreat!&lt;/p&gt;
 &lt;p&gt;Peace from Sri Lanka&lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
@@ -1135,11 +1135,11 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;&lt;strong&gt;Kindle&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-07-02/dpd-kindle.mobi"&gt;DPD for Kindle&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to install DPD for &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;Win&lt;/a&gt; /  &lt;a href="https://digitalpalidictionary.github.io/install_mac.html"&gt;Mac&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install_linux.html"&gt;Linux&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install_ios.html"&gt;iOS&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install_android_mdict.html"&gt;Android&lt;/a&gt;, and &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt; thereafter.&lt;/p&gt;
-&lt;p&gt;Do you have a Kindle? Here's how to &lt;a href="https://digitalpalidictionary.github.io/kindle.html"&gt;add DPD as a dictionary&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here's how to get this latest version of DPD inside &lt;a href="https://digitalpalidictionary.github.io/tpr.html#get-the-latest-version-of-dpd"&gt;Tipitaka Pali Reader&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog are here&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to install DPD for &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;Win&lt;/a&gt; /  &lt;a href="https://digitalpalidictionary.github.io/install/mac/"&gt;Mac&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install/linux/"&gt;Linux&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install/ios/"&gt;iOS&lt;/a&gt; / &lt;a href="https://digitalpalidictionary.github.io/install/android_dicttango/"&gt;Android&lt;/a&gt;, and &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt; thereafter.&lt;/p&gt;
+&lt;p&gt;Do you have a Kindle? Here's how to &lt;a href="https://digitalpalidictionary.github.io/install/kindle/"&gt;add DPD as a dictionary&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Here's how to get this latest version of DPD inside &lt;a href="https://digitalpalidictionary.github.io/integrations/tpr/#updates"&gt;Tipitaka Pali Reader&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog are here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;&lt;em&gt;mettacittena,&lt;/em&gt;&lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1161,10 +1161,10 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-05-04/dpd-grammar.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-05-04/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog are here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;If you use &lt;a href="https://play.google.com/store/apps/details?id=com.paauk.tipitakapalireader&amp;amp;hl=en&amp;amp;gl=US"&gt;Tipiṭaka Pāḷi Reader&lt;/a&gt;, here's how to &lt;a href="https://digitalpalidictionary.github.io/tpr.html#get-the-latest-version-of-dpd"&gt;update DPD&lt;/a&gt; with this latest release .  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog are here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you use &lt;a href="https://play.google.com/store/apps/details?id=com.paauk.tipitakapalireader&amp;amp;hl=en&amp;amp;gl=US"&gt;Tipiṭaka Pāḷi Reader&lt;/a&gt;, here's how to &lt;a href="https://digitalpalidictionary.github.io/integrations/tpr/#updates"&gt;update DPD&lt;/a&gt; with this latest release .  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Have a most blessed Vesākha full moon!  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1177,7 +1177,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update (April 2023)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,  &lt;/p&gt;
 &lt;p&gt;There are a few dictionary updates worth noting this month.  &lt;/p&gt;
-&lt;p&gt;There is now 100% dictionary recognition in the &lt;a href="https://digitalpalidictionary.github.io/features.html#100-dictionary-recognition-in-these-books"&gt;following books&lt;/a&gt; up to and including Aṅguttara Nikāya Book 7.  &lt;/p&gt;
+&lt;p&gt;There is now 100% dictionary recognition in the &lt;a href="https://digitalpalidictionary.github.io/features/features/#100-dictionary-recognition-in-these-books"&gt;following books&lt;/a&gt; up to and including Aṅguttara Nikāya Book 7.  &lt;/p&gt;
 &lt;p&gt;The major improvement this month is sandhi-splitting and compound deconstruction now includes all books of Vinaya, Sutta and Abhidhamma mūla and aṭṭhakathā. Previously there were about 14 000 deconstructed compounds in DPD, now there are more than 338 000! That's about 92% word recognition in mūla and aṭṭhakathā. This will be very helpful to those of you who spend time reading the commentaries.  &lt;/p&gt;
 &lt;p&gt;A big thank you to Max in Massachusetts who provided access to a cloud server which made this enormous computational task possible.  &lt;/p&gt;
 &lt;p&gt;The only other tool which does a similar job is &lt;a href="https://www.digitalpalireader.online/_dprhtml/index.html?analysis=alamettaavataa&amp;amp;frombox=1"&gt;DPR Analysis&lt;/a&gt;, developed by Ven. Yuttadhammo more than ten years ago. The fact that this is the first real improvement in this domain in a decade is indicative of two things: one, how incredibly forward thinking the Canadian Venerable was in this regard, and two, the enormous complexity of the task involved.  &lt;/p&gt;
@@ -1189,10 +1189,10 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-04-05/dpd-grammar.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-04-05/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to install on &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;Win&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install_mac.html"&gt;Mac&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install_ios.html"&gt;IOS&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install_android_mdict.html"&gt;Android&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here are instructions on how to &lt;a href="https://digitalpalidictionary.github.io/tpr.html#get-the-latest-version-of-dpd"&gt;update DPD in Tipitaka Pali Reader.&lt;/a&gt;  &lt;/p&gt;
-&lt;p&gt;The details of all this month's software developments and changelog are &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;here&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to install on &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;Win&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install/mac/"&gt;Mac&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install/ios/"&gt;IOS&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install/android_dicttango/"&gt;Android&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Here are instructions on how to &lt;a href="https://digitalpalidictionary.github.io/integrations/tpr/#updates"&gt;update DPD in Tipitaka Pali Reader.&lt;/a&gt;  &lt;/p&gt;
+&lt;p&gt;The details of all this month's software developments and changelog are &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you well with your theoretical studies and practice,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1204,7 +1204,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
       <pubDate>Mon, 06 Mar 2023 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update (March 2023)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,  &lt;/p&gt;
-&lt;p&gt;There is only one dictionary update worth noting this month, that is 100% dictionary recognition in the &lt;a href="https://digitalpalidictionary.github.io/features.html#100-dictionary-recognition-in-these-books"&gt;following books&lt;/a&gt; up to and including Aṅguttara Nikāya Book 6.&lt;/p&gt;
+&lt;p&gt;There is only one dictionary update worth noting this month, that is 100% dictionary recognition in the &lt;a href="https://digitalpalidictionary.github.io/features/features/#100-dictionary-recognition-in-these-books"&gt;following books&lt;/a&gt; up to and including Aṅguttara Nikāya Book 6.&lt;/p&gt;
 &lt;p&gt;I have recently received a gift of an amazing new database model for the dictionary, which allows me to move way beyond what is possible with the LibreOffice spreadsheet I have been using for the past few years. The fruits of that will become evident in the following months.&lt;/p&gt;
 &lt;p&gt;Please use these links to download the latest version.  &lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-03-06/dpd-goldendict.zip"&gt;DPD for GoldenDict&lt;/a&gt;&lt;br /&gt;
@@ -1212,10 +1212,10 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-03-06/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-03-06/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;If you use Tipitaka Pāli Reader, here's how to &lt;a href="https://digitalpalidictionary.github.io/tpr.html#get-the-latest-version-of-dpd"&gt;update DPD inside TPR&lt;/a&gt;.   &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;The details of all this month's &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;software developments and changelog are here&lt;/a&gt;.   &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;If you use Tipitaka Pāli Reader, here's how to &lt;a href="https://digitalpalidictionary.github.io/integrations/tpr/#updates"&gt;update DPD inside TPR&lt;/a&gt;.   &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;The details of all this month's &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;software developments and changelog are here&lt;/a&gt;.   &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Mettacittena,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1228,22 +1228,22 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update (Feb 2023)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,  &lt;/p&gt;
 &lt;p&gt;There are a few dictionary updates worth noting this month.   &lt;/p&gt;
-&lt;p&gt;There is now &lt;strong&gt;100% dictionary recognition&lt;/strong&gt; in the &lt;a href="https://digitalpalidictionary.github.io/features.html#100-dictionary-recognition-in-these-books"&gt;all these books&lt;/a&gt; up to and including Aṅguttara Nikāya Book 5.   &lt;/p&gt;
+&lt;p&gt;There is now &lt;strong&gt;100% dictionary recognition&lt;/strong&gt; in the &lt;a href="https://digitalpalidictionary.github.io/features/features/#100-dictionary-recognition-in-these-books"&gt;all these books&lt;/a&gt; up to and including Aṅguttara Nikāya Book 5.   &lt;/p&gt;
 &lt;p&gt;I have updated the &lt;strong&gt;numbering system&lt;/strong&gt; to clearly show words, like &lt;em&gt;sara&lt;/em&gt;, with the same spelling, but derived from different sources.  &lt;/p&gt;
 &lt;p&gt;&lt;img alt="renumbering.png" src="https://docs.dpdict.net/pics/newsletters/f9214b8a1944.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;You can read &lt;a href="https://digitalpalidictionary.github.io/features.html#numbering-system"&gt;more about that here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;You can read &lt;a href="https://digitalpalidictionary.github.io/features/features/#numbering-system"&gt;more about that here&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;A few bugs in the &lt;strong&gt;MDict version&lt;/strong&gt; have been found and removed. Thanks to Ven. Kusalacitto in Thailand for solving this tricky puzzle.  &lt;/p&gt;
 &lt;p&gt;I also received a set of words from Ven. Devamitta in Malaysia, mostly &lt;strong&gt;technical Vinaya terms&lt;/strong&gt; and obscure Pāḷi words found in Sri Lankan and Thai daily chanting. Those have all been added to the dictionary. If you read Russian, DPS, his &lt;a href="https://sasanarakkha.github.io/study-tools/dps.html"&gt;Pāḷi Russian dictionary is available here&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;If you enjoy using &lt;strong&gt;Tipitaka Pali Reader&lt;/strong&gt;, there is now the option to update to the very latest release of DPD as well as download a variety of other useful dictionaries and extensions. &lt;a href="https://digitalpalidictionary.github.io/tpr.html#get-the-latest-version-of-dpd"&gt;More on that here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;If you enjoy using &lt;strong&gt;Tipitaka Pali Reader&lt;/strong&gt;, there is now the option to update to the very latest release of DPD as well as download a variety of other useful dictionaries and extensions. &lt;a href="https://digitalpalidictionary.github.io/integrations/tpr/#updates"&gt;More on that here&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;With that, here is your monthly &lt;strong&gt;DPD update&lt;/strong&gt;. Use these links to download the latest version.  &lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-02-05/dpd-goldendict.zip"&gt;DPD for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-02-05/dpd-mdict.mdx"&gt;DPD for MDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-02-05/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-02-05/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html#2023-02-05"&gt;change-log are here&lt;/a&gt;.   &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;found on the website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;The details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/#2023-02-05"&gt;change-log are here&lt;/a&gt;.   &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be &lt;a href="https://digitalpalidictionary.github.io/"&gt;found on the website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Sending you mettā from Sri Lanka,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1255,20 +1255,20 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
       <pubDate>Fri, 06 Jan 2023 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update (Jan 2023)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,&lt;/p&gt;
-&lt;p&gt;There are a few dictionary updates worth noting this month. You will be please to know there is now 100% dictionary recognition up to and including &lt;a href="https://digitalpalidictionary.github.io/features.html#100-dictionary-recognition-in-these-books"&gt;Aṅguttara Nikaya Book 3&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;There is a new button called &lt;a href="https://digitalpalidictionary.github.io/features.html?highlight=word#word-family"&gt;word family&lt;/a&gt; which displays all words which are not part of the root system, derived from a common source using prefixes and suffixes.&lt;/p&gt;
+&lt;p&gt;There are a few dictionary updates worth noting this month. You will be please to know there is now 100% dictionary recognition up to and including &lt;a href="https://digitalpalidictionary.github.io/features/features/#100-dictionary-recognition-in-these-books"&gt;Aṅguttara Nikaya Book 3&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;There is a new button called &lt;a href="https://digitalpalidictionary.github.io/features/features/#word-family"&gt;word family&lt;/a&gt; which displays all words which are not part of the root system, derived from a common source using prefixes and suffixes.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="word families.png" src="https://docs.dpdict.net/pics/newsletters/28cb91703449.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;So far I have added about 300 families, my data suggests there are another 1500 families which can be added over the coming months.&lt;/p&gt;
-&lt;p&gt;I have started a &lt;a href="https://digitalpalidictionary.github.io/bibliography.html"&gt;bibliography&lt;/a&gt; and a &lt;a href="https://digitalpalidictionary.github.io/thanks.html"&gt;thanks&lt;/a&gt; section which can be found on the website as well as in the dictionary by just searching for "bibliography" and "thanks".&lt;/p&gt;
+&lt;p&gt;I have started a &lt;a href="https://digitalpalidictionary.github.io/bibliography/"&gt;bibliography&lt;/a&gt; and a &lt;a href="https://digitalpalidictionary.github.io/thanks/"&gt;thanks&lt;/a&gt; section which can be found on the website as well as in the dictionary by just searching for "bibliography" and "thanks".&lt;/p&gt;
 &lt;p&gt;With that, here is your monthly DPD update and links to download the latest version.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-01-06/dpd-goldendict.zip"&gt;DPD for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-01-06/dpd-mdict.mdx"&gt;DPD for MDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-01-06/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2023-01-06/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;. Thanks to the &lt;a href="https://www.youtube.com/channel/UC73nNRzMzvweRb52ArFG3Gg"&gt;Learn Pali Channel on Youtube&lt;/a&gt; for making a &lt;a href="https://www.youtube.com/watch?v=KZ4CecdVL0k"&gt;video of how to install DPD on Windows&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;. Thanks to the &lt;a href="https://www.youtube.com/channel/UC73nNRzMzvweRb52ArFG3Gg"&gt;Learn Pali Channel on Youtube&lt;/a&gt; for making a &lt;a href="https://www.youtube.com/watch?v=KZ4CecdVL0k"&gt;video of how to install DPD on Windows&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;If you follow the solar calendar, may you have a peace-filled new year, the natural result of skillful physical, verbal and mental activity.&lt;/p&gt;
 &lt;p&gt;Wishing you well,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
@@ -1281,7 +1281,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
       <pubDate>Sat, 10 Dec 2022 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update (Dec 2022)&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,&lt;/p&gt;
-&lt;p&gt;There are a few dictionary updates to take note of this month. I have completed the &lt;a href="https://digitalpalidictionary.github.io/rootdict.html?highlight=root%20matrix#root-matrix"&gt;Root Matrix&lt;/a&gt; which categorises all 28 000+ words derived from roots according to their part of speech and mode of the verb. This is a really great resource for Pāḷi teachers and students alike.&lt;/p&gt;
+&lt;p&gt;There are a few dictionary updates to take note of this month. I have completed the &lt;a href="https://digitalpalidictionary.github.io/features/rootdict/#root-matrix"&gt;Root Matrix&lt;/a&gt; which categorises all 28 000+ words derived from roots according to their part of speech and mode of the verb. This is a really great resource for Pāḷi teachers and students alike.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="√īr root matrix" src="https://docs.dpdict.net/pics/newsletters/bbec7130eab4.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;Please report any mistakes that you notice, there are bound to be a few glitches.&lt;/p&gt;
 &lt;p&gt;For sutta readers, there is now 100% dictionary recognition in the Saṃyutta Nikāya and the first two books of Aṅguttara Nikāya. Please let me know if you come across secondary meanings which need to be added.   &lt;/p&gt;
@@ -1292,9 +1292,9 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-12-08/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-12-08/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;. Thanks to the &lt;a href="https://www.youtube.com/channel/UC73nNRzMzvweRb52ArFG3Gg"&gt;Learn Pali Channel on Youtube&lt;/a&gt; for making a &lt;a href="https://www.youtube.com/watch?v=KZ4CecdVL0k"&gt;video of how to install DPD on Windows&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;. Thanks to the &lt;a href="https://www.youtube.com/channel/UC73nNRzMzvweRb52ArFG3Gg"&gt;Learn Pali Channel on Youtube&lt;/a&gt; for making a &lt;a href="https://www.youtube.com/watch?v=KZ4CecdVL0k"&gt;video of how to install DPD on Windows&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;May you have a deeper theoretical understanding and practical insight into this marvellous teaching.   &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1315,9 +1315,9 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-11-08/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-11-08/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you success with your Pāḷi studies and practice,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1337,9 +1337,9 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-10-10/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-10-10/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you well from Sri Lanka,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1353,7 +1353,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,&lt;/p&gt;
 &lt;p&gt;There are a few updates worth noting this month. There is now 100% dictionary recognition from the start of Dīgha Nikāya up until the Sakkasaṃyutta in Saṃyutta Nikāya. This process just involves adding basic information for missing words, mostly compounds and a few verbal forms, so please report any secondary meanings that you come across.&lt;/p&gt;
 &lt;p&gt;Good news for those of you who use &lt;a href="https://suttacentral.net/pitaka/sutta"&gt;Sutta Central&lt;/a&gt; as your main source of Pāḷi texts. I have added all the variant readings and spellings - mostly Thai variants and hyper-corrected niggahīta sandhis - found in the Mahāsaṅgīti edition texts to the dictionary, so you should also be getting 100% recognition as far as Sakkasaṃyutta in Saṃyutta Nikāya on Sutta Central. I will continue adding these as a matter of course from now onwards.&lt;/p&gt;
-&lt;p&gt;I have also put a basic system in place to alert you to the degree of completion of each dictionary entry's data. They fall quite neatly into 3 categories, just look out for the &lt;strong&gt;dot&lt;/strong&gt; after each entry. Find out what the different shades of gray mean &lt;a href="https://digitalpalidictionary.github.io/features.html#word-datas-degree-of-completion"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;I have also put a basic system in place to alert you to the degree of completion of each dictionary entry's data. They fall quite neatly into 3 categories, just look out for the &lt;strong&gt;dot&lt;/strong&gt; after each entry. Find out what the different shades of gray mean &lt;a href="https://digitalpalidictionary.github.io/features/features/#word-datas-degree-of-completion"&gt;here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="doc2.png" src="https://docs.dpdict.net/pics/newsletters/72f07d4ae3cc.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;With that, here is your monthly DPD update. Here are the links to download the latest version.&lt;/p&gt;
 &lt;p&gt;&lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-09-10/dpd-goldendict.zip"&gt;DPD for GoldenDict&lt;/a&gt;&lt;br /&gt;
@@ -1361,9 +1361,9 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-09-10/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-09-10/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;. Thanks to the &lt;a href="https://www.youtube.com/channel/UC73nNRzMzvweRb52ArFG3Gg"&gt;Learn Pali Channel on Youtube&lt;/a&gt; for making a &lt;a href="https://www.youtube.com/watch?v=KZ4CecdVL0k"&gt;video of how to install DPD on Windows&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;. Thanks to the &lt;a href="https://www.youtube.com/channel/UC73nNRzMzvweRb52ArFG3Gg"&gt;Learn Pali Channel on Youtube&lt;/a&gt; for making a &lt;a href="https://www.youtube.com/watch?v=KZ4CecdVL0k"&gt;video of how to install DPD on Windows&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you all the best with your Dhamma studies and practice  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1377,7 +1377,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,&lt;/p&gt;
 &lt;p&gt;There are a few updates to the dictionary this month that may be of interest to you.&lt;/p&gt;
 &lt;p&gt;There is now 100% dictionary recognition in the Dīgha and Majjhima Nikāya Mūla, including all compounds and sandhis, which makes for a very smooth reading experience. Certainly there will be secondary meanings missing, so please report those when you find them.&lt;/p&gt;
-&lt;p&gt;There is a welcome new addition to the Pāḷi Roots dictionary. The &lt;a href="https://digitalpalidictionary.github.io/rootdict.html#root-matrix"&gt;root matrix&lt;/a&gt; displays every word derived from a certain root, categorized according to part of speech (verbs, participles, nouns, etc.) and type of verb (causative, passive, desiderative, etc). I remember looking for something like this as a student, and the closest thing I found was in the back of Warder's grammar. Here is a more complete version of that same idea.&lt;/p&gt;
+&lt;p&gt;There is a welcome new addition to the Pāḷi Roots dictionary. The &lt;a href="https://digitalpalidictionary.github.io/features/rootdict/#root-matrix"&gt;root matrix&lt;/a&gt; displays every word derived from a certain root, categorized according to part of speech (verbs, participles, nouns, etc.) and type of verb (causative, passive, desiderative, etc). I remember looking for something like this as a student, and the closest thing I found was in the back of Warder's grammar. Here is a more complete version of that same idea.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="rootmatrix.png" src="https://docs.dpdict.net/pics/newsletters/23962e8e80ee.jpg" /&gt;&lt;br /&gt;
 There are a few other aesthetic changes. Any inflected forms not found in the Chaṭṭha Saṅgāyana corpus are now grayed out in the inflection tables, allowing for a faster overview.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="declension table.png" src="https://docs.dpdict.net/pics/newsletters/4fb9061379ff.jpg" /&gt;&lt;/p&gt;
@@ -1388,9 +1388,9 @@ There are a few other aesthetic changes. Any inflected forms not found in the Ch
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-08-12/dpd-grammar-goldendict.zip"&gt;DPD Grammar for GoldenDict&lt;/a&gt;&lt;br /&gt;
 &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-08-12/dpd-grammar-mdict.mdx"&gt;DPD Grammar for MDict&lt;/a&gt;  &lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub.&lt;/a&gt;  &lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are details of all this month's software developments and &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;changelog&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you well from Sri Lanka  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1405,13 +1405,13 @@ There are a few other aesthetic changes. Any inflected forms not found in the Ch
 &lt;p&gt;I have been developing a process to get &lt;strong&gt;100% dictionary word recognition&lt;/strong&gt; in the sutta texts. This requires adding numerous missing compounds and splitting sandhis. The end result is a very smooth reading experience. Please test it out with Dīgha Nikāya books 1, 2 and 3 and Majjhima Nikāya book 2. I will keep adding words slowly over the next few months. The process I am using doesn't necessarily pick up secondary meanings, so please report those if you find them.  &lt;/p&gt;
 &lt;p&gt;As per your requests I have created a &lt;strong&gt;Grammar Dictionary&lt;/strong&gt; which suggests all the possible parts of speech and grammatical information for any word. It's surprisingly useful, especially for infrequently used verbal forms.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="mantavho.png" src="https://docs.dpdict.net/pics/newsletters/558278bdfed1.jpg" /&gt;&lt;br /&gt;
-Download it for &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-07-13/dpd-grammar-goldendict.zip"&gt;GoldenDict&lt;/a&gt; or &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-07-13/dpd-mdict.mdx"&gt;MDict&lt;/a&gt; and try it out, it's a great companion to DPD. More information can be found &lt;a href="https://digitalpalidictionary.github.io/grammardict.html"&gt;on the website&lt;/a&gt;.  &lt;/p&gt;
+Download it for &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-07-13/dpd-grammar-goldendict.zip"&gt;GoldenDict&lt;/a&gt; or &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-07-13/dpd-mdict.mdx"&gt;MDict&lt;/a&gt; and try it out, it's a great companion to DPD. More information can be found &lt;a href="https://digitalpalidictionary.github.io/features/grammardict/"&gt;on the website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;With that, here is your monthly DPD update.  &lt;/p&gt;
 &lt;p&gt;You can download the latest &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-07-13/dpd-goldendict.zip"&gt;DPD for &lt;strong&gt;GoldenDict&lt;/strong&gt; here&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;If you're on &lt;strong&gt;iOS or Android&lt;/strong&gt;, there have been a few improvements to DPD for MDict, so please &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-07-13/dpd-mdict.mdx"&gt;update to the latest version&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Or you can always get everything directly from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on GitHub&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Details of all this month's software developments and changes &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;can be seen here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Here are more detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Details of all this month's software developments and changes &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;can be seen here&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.   &lt;/p&gt;
 &lt;p&gt;Wishing all the monastics a most fruitful vassa retreat,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
@@ -1424,15 +1424,15 @@ Download it for &lt;a href="https://github.com/digitalpalidictionary/digitalpali
       <pubDate>Tue, 14 Jun 2022 00:00:00 GMT</pubDate>
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,&lt;/p&gt;
-&lt;p&gt;Good news for those of you on iOS and Android. You can now use DPD with the MDict app which allows word lookup with a single click. Find out here how to install it for &lt;a href="https://digitalpalidictionary.github.io/install_ios.html"&gt;iOS&lt;/a&gt; and &lt;a href="https://digitalpalidictionary.github.io/install_android_mdict.html"&gt;Android&lt;/a&gt;. A big thank you to Ven. Dhammañāṇa from Vietnam for cracking the code.&lt;/p&gt;
+&lt;p&gt;Good news for those of you on iOS and Android. You can now use DPD with the MDict app which allows word lookup with a single click. Find out here how to install it for &lt;a href="https://digitalpalidictionary.github.io/install/ios/"&gt;iOS&lt;/a&gt; and &lt;a href="https://digitalpalidictionary.github.io/install/android_dicttango/"&gt;Android&lt;/a&gt;. A big thank you to Ven. Dhammañāṇa from Vietnam for cracking the code.&lt;/p&gt;
 &lt;p&gt;I have been working for some time now on automating compound deconstructing and sandhi splitting. It has finally reached a point where I am happy to share it. It is not perfect, an intelligence will always be required to discern context, but it is better than anything else which currently exists, giving more accurate results and fewer false positives. If you open &lt;em&gt;bahalamadhukatelanāgabalapicchillādīnaṃ&lt;/em&gt;in DPD, it will show the breakup, which can be clicked on to take you to the relevant words.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="bahalamadhukatelanāgabalapicchillādīnaṃ.png" src="https://docs.dpdict.net/pics/newsletters/77fa2b9c1b19.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;The texts I was using to test it are Majjhima Nikāya 51-100 Mūla and Aṭṭhakathā. Please test it out for yourself, you should now be getting 100% dictionary recognition in that part of the corpus.&lt;/p&gt;
 &lt;p&gt;With that, here is your monthly update. You can &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-06-14/dpd-2022-06-14.zip"&gt;download the latest .zip directly&lt;/a&gt; or always get the latest version from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on Github&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt; can be found on the website.&lt;/p&gt;
-&lt;p&gt;More detailed information about the various features can be found &lt;a href="https://digitalpalidictionary.github.io/features.html"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;A changelog of all this month's updates and developments can be seen &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;here&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt; can be found on the website.&lt;/p&gt;
+&lt;p&gt;More detailed information about the various features can be found &lt;a href="https://digitalpalidictionary.github.io/features/features/"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;A changelog of all this month's updates and developments can be seen &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you all the best with Dhamma study and practice.  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1447,10 +1447,10 @@ Download it for &lt;a href="https://github.com/digitalpalidictionary/digitalpali
 &lt;p&gt;I am happy to say that I now have permission from my preceptor to share DPD more widely, under the proviso that it is a work in progress.&lt;/p&gt;
 &lt;p&gt;So please feel free to share it with your fellow monastics, colleagues, students, Dhamma friends and anyone else who may benefit from its use.&lt;/p&gt;
 &lt;p&gt;Here is your monthly update. You can &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-05-15/dpd-2022-05-15.zip"&gt;download the latest .zip directly&lt;/a&gt; or always get the latest version from &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;this page on Github&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt; can be found on the website.&lt;/p&gt;
-&lt;p&gt;More detailed information about the various features can be found &lt;a href="https://digitalpalidictionary.github.io/features.html"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;A changelog of all this month's updates and developments can be seen &lt;a href="https://digitalpalidictionary.github.io/changelog.html"&gt;here&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt; can be found on the website.&lt;/p&gt;
+&lt;p&gt;More detailed information about the various features can be found &lt;a href="https://digitalpalidictionary.github.io/features/features/"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;A changelog of all this month's updates and developments can be seen &lt;a href="https://digitalpalidictionary.github.io/changelog/"&gt;here&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you a most auspicious Vesākha full moon day.   &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1463,12 +1463,12 @@ Download it for &lt;a href="https://github.com/digitalpalidictionary/digitalpali
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,  &lt;/p&gt;
 &lt;p&gt;Here is your monthly DPD update. You can download the latest .zip &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-04-16/dpd-2022-04-16.zip"&gt;here&lt;/a&gt; or always get the latest version from this page &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;on Github&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; can be found on the website.  &lt;/p&gt;
+&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; can be found on the website.  &lt;/p&gt;
 &lt;p&gt;There is one interesting new feature this month, an English to Pāḷi dictionary is now included.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="english-to-pali-dict.png" src="https://docs.dpdict.net/pics/newsletters/1f4f12b1d3d2.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;You can find out how to use it on the &lt;a href="https://digitalpalidictionary.github.io/features.html#english-to-p%C4%81%E1%B8%B7i-dictionary"&gt;features page&lt;/a&gt; of the website.  &lt;/p&gt;
+&lt;p&gt;You can find out how to use it on the &lt;a href="https://digitalpalidictionary.github.io/features/features/#english-to-pali-dictionary"&gt;features page&lt;/a&gt; of the website.  &lt;/p&gt;
 &lt;p&gt;A changelog of all this month's updates and developments can be seen &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/tag/2022-04-16"&gt;here&lt;/a&gt;, which includes Thai script recognition and in-built help pages.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;Wishing you all the best,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1481,12 +1481,12 @@ Download it for &lt;a href="https://github.com/digitalpalidictionary/digitalpali
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Dear Venerable monastics, professors and Pāḷi nerds,  &lt;/p&gt;
 &lt;p&gt;Here is your monthly DPD update. You can download the latest .zip &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-03-17/dpd-2022-03-17.zip"&gt;here&lt;/a&gt; or get the latest version &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases"&gt;on Github&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;update&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;install&lt;/a&gt; can be found on the website.  &lt;/p&gt;
+&lt;p&gt;Detailed instructions on how to &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;update&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;install&lt;/a&gt; can be found on the website.  &lt;/p&gt;
 &lt;p&gt;There is one interesting new feature this month, a &lt;strong&gt;frequency&lt;/strong&gt; &lt;strong&gt;map&lt;/strong&gt; for every word.  &lt;/p&gt;
 &lt;p&gt;&lt;img alt="word frequency.png" src="https://docs.dpdict.net/pics/newsletters/9d798713d065.jpg" /&gt;  &lt;/p&gt;
-&lt;p&gt;This displays a snapshot overview of &lt;em&gt;where&lt;/em&gt; and &lt;em&gt;how often&lt;/em&gt; a word and its inflections occur in the Chaṭṭha Saṅgāyana corpus, a very useful feature for those who are interested in the development of language and ideas over time. More information about this new feature can be found &lt;a href="https://digitalpalidictionary.github.io/frequency.html"&gt;on this webpage&lt;/a&gt;.  &lt;/p&gt;
+&lt;p&gt;This displays a snapshot overview of &lt;em&gt;where&lt;/em&gt; and &lt;em&gt;how often&lt;/em&gt; a word and its inflections occur in the Chaṭṭha Saṅgāyana corpus, a very useful feature for those who are interested in the development of language and ideas over time. More information about this new feature can be found &lt;a href="https://digitalpalidictionary.github.io/features/frequency/"&gt;on this webpage&lt;/a&gt;.  &lt;/p&gt;
 &lt;p&gt;A changelog of all this month's updates and developments can be seen &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/tag/2022-03-17"&gt;here&lt;/a&gt;.  &lt;/p&gt;
-&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/titlepage.html"&gt;website&lt;/a&gt;.   &lt;/p&gt;
+&lt;p&gt;Anything else you need to know about DPD can be found on the &lt;a href="https://digitalpalidictionary.github.io/"&gt;website&lt;/a&gt;.   &lt;/p&gt;
 &lt;p&gt;Wishing you all the best,  &lt;/p&gt;
 &lt;p&gt;Bodhirasa.&lt;/p&gt;
 &lt;hr /&gt;</description>
@@ -1499,9 +1499,9 @@ Download it for &lt;a href="https://github.com/digitalpalidictionary/digitalpali
       <description>&lt;p&gt;&lt;strong&gt;Digital Pāḷi Dictionary update&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;Hi&lt;/p&gt;
 &lt;p&gt;Here's your monthly DPD update. Please download the latest version &lt;a href="https://github.com/digitalpalidictionary/digitalpalidictionary/releases/download/2022-02-16/dpd-2022-02-16.zip"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;There is a new webpage &lt;a href="https://digitalpalidictionary.github.io/"&gt;https://digitalpalidictionary.github.io/&lt;/a&gt;. It has all the relevant information related to DPD, including all the &lt;a href="https://digitalpalidictionary.github.io/features.html"&gt;new features&lt;/a&gt; and some &lt;a href="https://digitalpalidictionary.github.io/gd_advanced_features.html"&gt;advanced settings in GoldenDict&lt;/a&gt;, including the much requested dark-mode.&lt;/p&gt;
-&lt;p&gt;To update, follow the instructions &lt;a href="https://digitalpalidictionary.github.io/update.html"&gt;here&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;If you need help with the installation and setup, here's a step by step guide for &lt;a href="https://digitalpalidictionary.github.io/install_win.html"&gt;Windows&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install_mac.html"&gt;Mac&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install_linux.html"&gt;Linux&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install_andoid.html"&gt;Android&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;There is a new webpage &lt;a href="https://digitalpalidictionary.github.io/"&gt;https://digitalpalidictionary.github.io/&lt;/a&gt;. It has all the relevant information related to DPD, including all the &lt;a href="https://digitalpalidictionary.github.io/features/features/"&gt;new features&lt;/a&gt; and some &lt;a href="https://digitalpalidictionary.github.io/goldendict/advanced/"&gt;advanced settings in GoldenDict&lt;/a&gt;, including the much requested dark-mode.&lt;/p&gt;
+&lt;p&gt;To update, follow the instructions &lt;a href="https://digitalpalidictionary.github.io/install/update/"&gt;here&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;If you need help with the installation and setup, here's a step by step guide for &lt;a href="https://digitalpalidictionary.github.io/install/win/"&gt;Windows&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install/mac/"&gt;Mac&lt;/a&gt;, &lt;a href="https://digitalpalidictionary.github.io/install/linux/"&gt;Linux&lt;/a&gt; or &lt;a href="https://digitalpalidictionary.github.io/install/android_dicttango/"&gt;Android&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;Please let me know if you have any problems, I am happy to help.&lt;/p&gt;
 &lt;p&gt;Wishing you well,&lt;/p&gt;
 &lt;p&gt;Bodhirasa&lt;/p&gt;
