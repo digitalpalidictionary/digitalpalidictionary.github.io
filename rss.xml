@@ -6,7 +6,7 @@
     <description>Monthly updates from the Digital Pāḷi Dictionary.</description>
     <language>en</language>
     <managingEditor>dpd@4nt.org (Bodhirasa Bhikkhu)</managingEditor>
-    <lastBuildDate>Sat, 12 Dec 2026 04:39:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 03:53:38 GMT</lastBuildDate>
     <atom:link href="https://docs.dpdict.net/rss.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Digital Pāḷi Dictionary update — October 2026</title>
@@ -725,7 +725,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;Dear Venerable monastics, professors, and Pāḷi nerds,&lt;/p&gt;
 &lt;p&gt;There is one dictionary update worth noting this month.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;- CST Bold Definitions Search&lt;/strong&gt;&lt;/p&gt;
-&lt;p&gt;The DPD website &lt;a href="http://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; now contains a search engine to find &lt;strong&gt;bold defined&lt;/strong&gt; terms within the Chaṭṭha Saṅgāyana Tipiṭaka. This allows you to quickly find definitions of words in Pāḷi within Vinaya, Khuddaka Nikāya, Aṭṭhakathā, Ṭīkā and Aññā texts. This is a modern version of the only dictionary Buddhist monstics have been using for millenia. For detailed information on how to use this feature, please see the &lt;a href="https://digitalpalidictionary.github.io/webapp/cst_bold_def/"&gt;DPD docs website&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The DPD website &lt;a href="https://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; now contains a search engine to find &lt;strong&gt;bold defined&lt;/strong&gt; terms within the Chaṭṭha Saṅgāyana Tipiṭaka. This allows you to quickly find definitions of words in Pāḷi within Vinaya, Khuddaka Nikāya, Aṭṭhakathā, Ṭīkā and Aññā texts. This is a modern version of the only dictionary Buddhist monstics have been using for millenia. For detailed information on how to use this feature, please see the &lt;a href="https://digitalpalidictionary.github.io/webapp/cst_bold_def/"&gt;DPD docs website&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="image.png" src="https://docs.dpdict.net/pics/newsletters/06f8993dd123.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;- Latest release&lt;/strong&gt;&lt;/p&gt;
 &lt;p&gt;With that, I am very happy to share today's release with you. Please use these links to download the latest version of DPD for your device:&lt;/p&gt;
@@ -884,7 +884,7 @@ Thanks to all the software developers who have offered &lt;strong&gt;coding assi
 &lt;p&gt;DPD now instantly recognises all words combined with &lt;strong&gt;&lt;em&gt;api, ca, eva&lt;/em&gt; and &lt;em&gt;iti&lt;/em&gt;,&lt;/strong&gt; which are the four most common words in sandhi compounds.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;IPA&lt;/strong&gt; (International Phonetic Alphabet) is now tentatively included in the Grammar tab. This will facilitate the inclusion of text-to-speech pronunciation in future.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="image.png" src="https://docs.dpdict.net/pics/newsletters/bfd412785d18.jpg" /&gt;&lt;/p&gt;
-&lt;p&gt;You can now use &lt;a href="http://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; to always get the &lt;strong&gt;latest DPD online data&lt;/strong&gt; inside &lt;a href="https://digitalpalidictionary.github.io/webapp/api_goldendict/"&gt;GoldenDict&lt;/a&gt; and &lt;a href="https://digitalpalidictionary.github.io/webapp/api_dicttango/"&gt;DictTango&lt;/a&gt; without ever having to update. Find out more &lt;a href="https://digitalpalidictionary.github.io/webapp/api_goldendict/"&gt;here&lt;/a&gt;. This method combines all the best features of the website with the functionality of your favourite dictionary program. This is what it looks like in GoldenDict.&lt;/p&gt;
+&lt;p&gt;You can now use &lt;a href="https://www.dpdict.net"&gt;www.dpdict.net&lt;/a&gt; to always get the &lt;strong&gt;latest DPD online data&lt;/strong&gt; inside &lt;a href="https://digitalpalidictionary.github.io/webapp/api_goldendict/"&gt;GoldenDict&lt;/a&gt; and &lt;a href="https://digitalpalidictionary.github.io/webapp/api_dicttango/"&gt;DictTango&lt;/a&gt; without ever having to update. Find out more &lt;a href="https://digitalpalidictionary.github.io/webapp/api_goldendict/"&gt;here&lt;/a&gt;. This method combines all the best features of the website with the functionality of your favourite dictionary program. This is what it looks like in GoldenDict.&lt;/p&gt;
 &lt;p&gt;&lt;img alt="image.png" src="https://docs.dpdict.net/pics/newsletters/607898326ebc.jpg" /&gt;&lt;/p&gt;
 &lt;p&gt;And finally, for those of you who use a &lt;strong&gt;Kobo&lt;/strong&gt;&lt;strong&gt;eReader&lt;/strong&gt;, DPD is now available as a native dictionary. It's quick to install, &lt;a href="https://digitalpalidictionary.github.io/install/kobo/"&gt;here's how&lt;/a&gt;.&lt;/p&gt;
 &lt;p&gt;With that, I am very happy to share today's release with you. Please use these links to download the latest version of DPD for your device.&lt;/p&gt;
